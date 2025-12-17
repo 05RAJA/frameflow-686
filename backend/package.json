@@ -1,0 +1,26 @@
+{
+  "name": "express-mongoose-starter",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js Express backend with Mongoose",
+  "main": "src/web.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/web.js",
+    "dev": "nodemon src/web.js"
+  },
+  "keywords": [
+    "express",
+    "mongoose",
+    "rest",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
